@@ -1,0 +1,5 @@
+pip install pyserial
+pip install python-OBD
+pip install PySide6
+pip install pyqtgraph
+pip install pandas

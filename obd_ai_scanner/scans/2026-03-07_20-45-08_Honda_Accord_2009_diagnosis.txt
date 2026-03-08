@@ -1,0 +1,2 @@
+No se detectaron códigos de falla.
+El vehículo no reporta fallas activas.
